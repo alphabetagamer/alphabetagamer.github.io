@@ -2,706 +2,245 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Lokin Sethia's Portfolio</title>
-    <meta name="description" content="Lokin Sethia, Senior Machine Learning Engineer in Bangalore, India, working on agentic systems, RAG pipelines and LLM inference infrastructure." />
-    <link rel="shortcut icon" href="./images/Lokin Sethia.png" type="image/x-icon">
-    <!-- font-awesome -->
-    <link
-      rel="stylesheet"
-      href="./fontawesome-free-5.12.1-web/css/all.min.css"
-    />
-    <!-- css -->
-    <link rel="stylesheet" href="./css/styles.css" />
-    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@700&display=swap" rel="stylesheet">
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-173370679-1"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'UA-173370679-1');
-</script>
-
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lokin Sethia | Machine learning engineer</title>
+    <meta name="description" content="Lokin Sethia is a senior machine learning engineer in Bangalore, India, building agents, RAG systems and LLM infrastructure. Search the resume, see the work, say hello." />
+    <meta property="og:title" content="Lokin Sethia, machine learning engineer" />
+    <meta property="og:description" content="Agents, RAG systems and LLM infrastructure, built for real scale." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://lokin.dev/" />
+    <meta property="og:image" content="https://lokin.dev/images/share.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://lokin.dev/" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ff5f88'/%3E%3Cpath d='M7 9l7 7-7 7M16 23h9' fill='none' stroke='%232a0a14' stroke-width='4'/%3E%3C/svg%3E" />
+    <script>
+      try { const t = localStorage.getItem("theme"); if (t === "dark" || t === "light") document.documentElement.dataset.theme = t; } catch {}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Gabarito:wght@500;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/site.css" />
   </head>
-
   <body>
-    <!-- navbar -->
-    <nav class="nav" id="nav">
-      <div class="nav-center">
-        <!-- nav header -->
-        <div class="nav-header">
-          <a href="index.html" class="nav-logo text-logo" alt="nav logo">Lokin Sethia  <i class="fas fa-terminal"></i><br><h4>Senior Machine Learning Engineer - GenAI</h4></a>
-          <!-- <img src="./images/Lokin Sethiacr.png" class="nav-logo" alt="nav logo" /> -->
-          <button class="nav-btn" id="nav-btn">
-            <i class="fas fa-bars"></i>
-          </button>
-        </div>
-        <!-- nav-links -->
-        <ul class="nav-links">
-          <li>
-            <a href="index.html">home</a>
-          </li>
-          <li>
-            <a href="#about">About</a>
-          </li>
-          <li>
-            <a href="#projects">Projects</a>
-          </li>
-          <!-- <li>
-            <a href="#contact">contact</a>
-          </li> -->
-        </ul>
-      </div>
-    </nav>
-    <!-- end of navbar -->
+    <a class="skip" href="#main">Skip to content</a>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol id="i-github" viewBox="0 0 496 512"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z" /></symbol>
+      <symbol id="i-linkedin" viewBox="0 0 448 512"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z" /></symbol>
+      <symbol id="i-steam" viewBox="0 0 448 512"><path d="M395.5 177.5c0 33.8-27.5 61-61 61-33.8 0-61-27.3-61-61s27.3-61 61-61c33.5 0 61 27.2 61 61zm52.5.2c0 63-51 113.8-113.7 113.8L225 371.3c-4 43-40.5 76.8-84.5 76.8-40.5 0-74.7-28.8-83-67L0 358V250.7L97.2 290c15.1-9.2 32.2-13.3 52-11.5l71-101.7c.5-62.3 51.5-112.8 114-112.8C397 64 448 115 448 177.7zM203 363c0-34.7-27.8-62.5-62.5-62.5-4.5 0-9 .5-13.5 1.5l26 10.5c25.5 10.2 38 39 27.7 64.5-10.2 25.5-39.2 38-64.7 27.5-10.2-4-20.5-8.3-30.7-12.2 10.5 19.7 31.2 33.2 55.2 33.2 34.7 0 62.5-27.8 62.5-62.5zm207.5-185.3c0-42-34.3-76.2-76.2-76.2-42.3 0-76.5 34.2-76.5 76.2 0 42.2 34.3 76.2 76.5 76.2 41.9.1 76.2-33.9 76.2-76.2z" /></symbol>
+      <symbol id="i-facebook" viewBox="0 0 320 512"><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z" /></symbol>
+      <symbol id="i-mail" viewBox="0 0 512 512"><path d="M502.3 190.8c3.9-3.1 9.7-.2 9.7 4.7V400c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48V195.6c0-5 5.7-7.8 9.7-4.7 22.4 17.4 52.1 39.5 154.1 113.6 21.1 15.4 56.7 47.8 92.2 47.6 35.7.3 72-32.8 92.3-47.6 102-74.1 131.6-96.3 154-113.7zM256 320c23.2.4 56.6-29.2 73.4-41.4 132.7-96.3 142.8-104.7 173.4-128.7 5.8-4.5 9.2-11.5 9.2-18.9v-19c0-26.5-21.5-48-48-48H48C21.5 64 0 85.5 0 112v19c0 7.4 3.4 14.3 9.2 18.9 30.6 23.9 40.7 32.4 173.4 128.7 16.8 12.2 50.2 41.8 73.4 41.4z" /></symbol>
+    </svg>
 
-    <!-- sidebar -->
-    <aside class="sidebar" id="sidebar">
-      <div>
-        <button class="close-btn" id="close-btn">
-          <i class="fas fa-times"></i>
+    <header class="canopy">
+      <nav class="inner" aria-label="Main">
+        <a class="name" href="#main">Lokin Sethia</a>
+        <a class="link" href="#work">Work</a>
+        <a class="link" href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <button id="theme" type="button" aria-label="Switch between light and dark">
+          <svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="8" fill="none" stroke="currentColor" stroke-width="2.5" /><path d="M11 3a8 8 0 0 1 0 16z" fill="currentColor" /></svg>
         </button>
-        <!-- nav-links -->
-        <ul class="sidebar-links">
-          <li>
-            <a href="index.html">Home</a>
-          </li>
-          <li>
-            <a href="#about" onclick="closeSidebar()">About</a>
-          </li>
-          <li>
-            <a href="#projects" onclick="closeSidebar()">Projects</a>
-          </li>
-          <!-- <li>
-            <a href="#contact" onclick="closeSidebar()">contact</a>
-          </li> -->
-        </ul>
-        
-        <!-- social icons -->
-        <ul class="social-icons">
-          <li>
-            <a href="https://github.com/alphabetagamer" class="social-icon">
-              <i class="fab fa-github"></i>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.facebook.com/lokin2906/" class="social-icon">
-              <i class="fab fa-facebook-square"></i>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.linkedin.com/in/lokin-sethia-456626154/" class="social-icon">
-              <i class="fab fa-linkedin"></i>
-            </a>
-          </li>
-          <li>
-            <a href="https://steamcommunity.com/id/alphabeta_g/" class="social-icon">
-              <i class="fab fa-steam-symbol"></i>
-            </a>
-          </li>
-          <!-- <li>
-            <a href="./resume/Lokin_Sethia_Resume.pdf" class="social-icon" download>
-              <i class="fas fa-file-pdf"></i>
-            </a>
-            </li> -->
-        </ul>
-      </div>
-    </aside>
-    <!-- end of sidebar -->
-
-    <!-- header -->
-    <header class="hero">
-      <div class="section-center hero-center">
-        <article class="hero-info">
-          <h2 class="above">Hi👋</h2>
-          <div class="underline"></div>
-          <h2 class="h2-type">I'm <span id="input">Lokin</span></h2>
-          
-          <!-- <div class="resume">
-            <a href="./resume/" class="btn hero-btn" download> >_ Download Resume</a>
-        </div> -->
-          <!-- social icons -->
-          <ul class="social-icons hero-icons">
-            <li>
-              <a href="https://github.com/alphabetagamer" class="social-icon">
-                <i class="fab fa-github"></i>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.facebook.com/lokin2906/" class="social-icon">
-                <i class="fab fa-facebook-square"></i>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.linkedin.com/in/lokin-sethia-456626154/" class="social-icon">
-                <i class="fab fa-linkedin"></i>
-              </a>
-            </li>
-            <li>
-              <a href="https://steamcommunity.com/id/alphabeta_g/" class="social-icon">
-                <i class="fab fa-steam-symbol"></i>
-              </a>
-            </li>
-            <!-- <li>
-              <a href="./resume/Lokin_Sethia_Resume.pdf" class="social-icon" download>
-                <i class="fas fa-file-pdf"></i>
-              </a>
-            </li> -->
-          </ul>
-          <!-- <a href="#contact" class="btn hero-btn">Contact Me</a> -->
-        </article>
-        <article class="hero-img">
-          <img src="./images/lokin_cr.jpg" class="hero-photo" alt="Lokin Sethia" />
-        </article>
-      </div>
+        <button id="open-term" type="button" aria-label="Open the terminal" title="Open the terminal (~)">&gt;_</button>
+      </nav>
     </header>
-    <!-- end of header -->
 
-    <!-- about -->
-    <section id="about" class="section about">
-      <div class="section-center about-center">
-        <!-- about img -->
-        <article class="about-img">
-          <img
-            src="./images/about.svg" class="hero-photo" alt="about img"/>
-        </article>
-        <!-- about info -->
-        <article class="about-info">
-          <!-- section title -->
-          <div class="section-title about-title">
-            <h2>About  <i class="fas fa-user-ninja"></i></h2>
-            <div class="underline"></div>
-          </div>
-          <!--end of section title -->
-          <p>
-            Hey ! <br>
-I am Lokin, a Senior Machine Learning Engineer specialising in Generative AI, based in Bangalore, India. Over 7+ years I have delivered $4M+ in measurable business value across agentic systems, RAG pipelines and LLM inference infrastructure. I currently work at Reliance Intelligence, building an AI application at 500M+ user scale.</p>
-          <p>
-            I specialise in LLMOps, GPU-optimised deployments, and the fine-tuning and quantisation of large language models, with a background in time series forecasting, NLP, cloud architecture and database engineering. I enjoy taking ML systems from research to production, and everyday I realize how much there is still left to explore <i class="fas fa-user-astronaut"></i>.</p>
-          <p>
-            I love collaborating and working in teams because of the unique dynamics, passion and fresh views everyone brings with them. I have a knack for learning and I am even quicker when it is with a team.<br> To know more about me, reach out to me at <a href="mailto:hello@lokin.dev">hello@lokin.dev</a>.
-          </p>
-        
-        </article>
-      </div>
-    </section>
-    <!-- end of about -->
+    <main id="main">
+      <section class="band hero">
+        <div class="inner">
+          <div>
+            <h1>Hi, I'm Lokin. I build AI that holds up at scale.</h1>
+            <p class="lede">Senior machine learning engineer in Bangalore. I take agents, RAG systems and LLM infrastructure from research to production, currently at Reliance Intelligence.</p>
+            <ul class="social">
+              <li><a href="https://github.com/alphabetagamer"><svg aria-hidden="true"><use href="#i-github" /></svg>GitHub</a></li>
+              <li><a href="https://www.linkedin.com/in/lokin-sethia-456626154/"><svg aria-hidden="true"><use href="#i-linkedin" /></svg>LinkedIn</a></li>
+              <li><a href="mailto:hello@lokin.dev"><svg aria-hidden="true"><use href="#i-mail" /></svg>Email</a></li>
+              <li><a href="https://steamcommunity.com/id/alphabeta_g/"><svg aria-hidden="true"><use href="#i-steam" /></svg>Steam</a></li>
+              <li><a href="https://www.facebook.com/lokin2906/"><svg aria-hidden="true"><use href="#i-facebook" /></svg>Facebook</a></li>
+            </ul>
 
-    <!-- skills -->
-    <section id="skills" class="section">
-      <!-- section title -->
-      <div class="section-title">
-        <h2>Skills  <i class="fas fa-tools"></i></h2>
-        <div class="underline"></div>
-      </div>
-      <!--end of section title -->
-      <div class="services-center section-center">
-        <article class="service">
-          <i class="fas fa-brain service-icon"></i>
-          <h4>RAG / Agents / MCP</h4>
-          <div class="underline"></div>
-        </article>
-        <article class="service">
-          <i class="fas fa-microchip service-icon"></i>
-          <h4>vLLM / Fine-tuning / Quantisation</h4>
-          <div class="underline"></div>
-        </article>
-        <article class="service">
-          <i class="fas fa-microphone-alt service-icon"></i>
-          <h4>Voice Agents / LiveKit</h4>
-          <div class="underline"></div>
-        </article>
-        <article class="service">
-          <i class="fas fa-tasks service-icon"></i>
-          <h4>LLMOps / Evaluation / Observability</h4>
-          <div class="underline"></div>
-        </article>
-        <article class="service">
-          <span class="iconify service-icon" data-icon="logos:python" data-inline="false"></span>
-          <h4>Python / FastAPI / Flask / PySpark</h4>
-          <div class="underline"></div>
-        </article>
-        <article class="service">
-          <span class="iconify service-icon" data-icon="flat-color-icons:database" data-inline="false"></span>
-          <h4>Qdrant / Redis / PostgreSQL / MongoDB / Neo4j</h4>
-          <div class="underline"></div>
-        </article>
-        <article class="service">
-          <span class="iconify service-icon" data-icon="logos:kubernetes" data-inline="false"></span>
-          <h4>Kubernetes / Docker</h4>
-          <div class="underline"></div>
-        </article>
-        <article class="service">
-          <i class="fas fa-cloud service-icon"></i>
-          <h4>Azure / Terraform / CI/CD</h4>
-          <div class="underline"></div>
-        </article>
-        <article class="service">
-          <i class="fas fa-chart-line service-icon"></i>
-          <h4>Time Series Forecasting / AutoML</h4>
-          <div class="underline"></div>
-        </article>
-      </div>
-    </section>
-    <!-- end of skills -->
-
-    <!--experience-->
-    <section id="experience" class="section">
-      <!-- section title -->
-      <div class="section-title">
-        <h2>Experience   <i class="fas fa-briefcase"></i></h2>
-        <div class="underline"></div>
-      </div>
-      <div class="services-center section-center" >
-        <article class="experience">
-          <h3 class="title_exp">Reliance Intelligence</h3><p class="title_exp">(Jul 2026 - Present)</p>
-          <h4 class="title_exp">Role</h4>
-          <p class="title_exp">AI Engineer</p>
-          <h4 class="title_exp">About</h4>
-          <p>Building an AI application at 500M+ user scale, across the AI and platform stack:
-            <br>- Voice conversation flows with LiveKit, SIP trunking and speech-to-speech models
-            <br>- Hierarchical RAG for dynamic selection across 120+ skills and MCPs
-            <br>- Versioning and publishing pipeline for skills, with regression testing and blast-radius analysis
-            <br>- Guardrails, jailbreak detection and prompt-injection testing
-            <br>- Tracing and evaluations with MLflow and Langfuse</p>
-        </article>
-        <article class="experience">
-          <h3 class="title_exp">Docusign</h3><p class="title_exp">(Mar 2025 - Jul 2026)</p>
-          <h4 class="title_exp">Role</h4>
-          <p class="title_exp">GenAI Engineer</p>
-          <h4 class="title_exp">About</h4>
-          <p>Built and owned internal GenAI platforms:
-            <br>- Enterprise LLM chat platform serving 7,000+ employees with 500+ daily active users
-            <br>- Production RAG-as-a-Service with Docling, re-ranking and hybrid search
-            <br>- VectorDB benchmarking that led to org-wide adoption of Qdrant
-            <br>- 40% lower web search costs with Exa and a custom LiteLLM interceptor
-            <br>- Agentic workflows on Snowflake, CrewAI and Glean</p>
-        </article>
-        <article class="experience">
-          <h3 class="title_exp">Anheuser-Busch InBev</h3><p class="title_exp">(Feb 2022 - Mar 2025)</p>
-          <h4 class="title_exp">Role</h4>
-          <p class="title_exp">Senior Machine Learning Engineer</p>
-          <h4 class="title_exp">About</h4>
-          <p>Worked across GenAI, supply chain and product development:
-            <br>- LLM services on Kubernetes with MIG GPU partitioning, saving ~$200k in infrastructure costs
-            <br>- RAG Fusion engine for SQL and unstructured data
-            <br>- vLLM serving of quantised Mistral and LLaMA models
-            <br>- 500+ LightGBM models for brewing optimisation, with a Dash interface adding ~$300k in value
-            <br>- Duplicate invoice detection with $2M in verified savings
-            <br>- Technical lead for a team of 4 Data Scientists</p>
-        </article>
-        <article class="experience">
-          <h3 class="title_exp">Sopra Steria</h3><p class="title_exp">(Aug 2019 - Jan 2022)</p>
-          <h4 class="title_exp">Role</h4>
-          <p class="title_exp">Software Engineer</p>
-          <h4 class="title_exp">About</h4>
-          <p>Worked on AI/ML and backend solutions for customers:
-            <br>- REST API microservices with Flask on OpenShift, with Jenkins CI/CD
-            <br>- Search infrastructure optimisation using Elasticsearch
-            <br>- Benchmarking QnA models from HuggingFace and DeepPavlov
-            <br>- Mentored 3 interns, all of whom converted to full-time roles</p>
-        </article>
-        <!-- single service -->
-        <article class="experience">
-          <h3 class="title_exp">Sopra Steria</h3><p class="title_exp">(January 2019 - July 2019)</p>
-          <h4 class="title_exp">Role</h4> 
-          <p class="title_exp">Software Engineer Trainee</p>
-          <h4 class="title_exp">About</h4> 
-          <p>Worked on multiple technologies and software including
-            <br>-Neo4j
-            <br>-Elastic Search
-            <br>-Deep Learning models - CNNs , GANs etc
-            <br>-NodeJS
-            <br>-ExpressJS</p>
-        </article>
-        <article class="experience">
-          <h3 class="title_exp">WNM Clothing Pvt. Ltd.</h3><p class="title_exp">(June 2018 - August 2018)</p>
-          <h4 class="title_exp">Role</h4> 
-          <p class="title_exp">Web Developer</p>
-          <h4 class="title_exp">About</h4> 
-          <p>Sole Developer of the company's e-commerce web portal www.chivalri.com
-            <br>
-            Tasks and Technologies used:            
-            <br>-Hosting
-            <br>-Domain Registration and setup
-            <br>-Email Server Setup
-            <br>-Word Press
-            <br>-Woo commerce
-            <br>-Payment Gateway setup (RazorPay , Insta Mojo , Paytm)</p>
-        </article>
-        </div>
-        <!-- end of single service -->
-      <!--end of experience -->
-    </section>
-
-    <!-- timeline -->
-    <section id="education" class="section timeline">
-      <!-- section title -->
-      <div class="section-title">
-        <h2>Education   <i class="fas fa-graduation-cap"></i></h2>
-        <div class="underline"></div>
-      </div>
-      <!--end of section title -->
-      <div class="section-center timeline-center">
-        <!-- single timeline item -->
-        <article class="timeline-item">
-          <img src="./images/amity.png" class="timeline-logo" alt="logo">
-          <h4>2015-2019</h4>
-          <p>
-            Bachelors in Computer Science and Engineering
-            <br>
-            Amity University Kolkata
-            <br>
-            <span class="iconify" data-icon="bytesize:location" data-inline="false"></span>Kolkata,India
-          </p>
-          <span class="number">
-            3
-          </span>
-        </article>
-        <!-- end of  single timeline item -->
-        <!-- single timeline item -->
-        <article class="timeline-item">
-          <img src="./images/mpb.png" class="timeline-logo" alt="logo">
-          <h4>2014-2015</h4>
-          <p>
-            ISC
-            <br>
-            MP Birla FHS School 
-            <br>
-            <span class="iconify" data-icon="bytesize:location" data-inline="false"></span>Kolkata,India
-          <span class="number">
-            2
-          </span>
-          </p>
-        </article>
-        <!-- end of  single timeline item -->
-        <!-- single timeline item -->
-        <article class="timeline-item">
-          <img src="./images/mpb.png" class="timeline-logo" alt="logo">
-          <h4>2012-2013</h4>
-          <p>
-            ICSE
-            <br>
-            MP Birla FHS School 
-            <br>
-            <span class="iconify" data-icon="bytesize:location" data-inline="false"></span>Kolkata,India
-          </p>
-          <span class="number">
-            1
-          </span>
-        </article>
-        <!-- end of  single timeline item -->
-        <!-- single timeline item -->
-        <!-- end of  single timeline item -->
-      </div>
-    </section>
-    <!--end of  timeline -->
-    
-
-     <!-- languages -->
-     <section id="languages" class="section about">
-      <div class="section-center about-center">
-        <!-- about info -->
-        <article class="about-info">
-          <!-- section title -->
-          <div class="section-title about-title">
-            <h2>Languages   <i class="fas fa-handshake"></i></h2>
-            <div class="underline"></div>
-          </div>
-          <!--end of section title -->
-          <h4 id="hero">
-          </h4>
-          <br>
-          <p>English /  German  /  Hindi  /  Bengali  </p>
-        </article>
-        <!-- about img -->
-        <article class="about-img">
-          <img
-            src="./images/language.svg"
-            class="hero-photo"
-            alt="about img"
-          />
-        </article>
-      </div>
-    </section>
-    <!-- end of languages -->
-
-    <!-- Add Awards Section -->
-    <section id="awards" class="section">
-      <!-- section title -->
-      <div class="section-title">
-        <h2>Awards   <i class="fas fa-trophy"></i></h2>
-        <div class="underline"></div>
-      </div>
-      <!--end of section title -->
-      <div class="services-center section-center">
-        <!-- single award -->
-        <article class="experience">
-          <h3 class="title_exp">Performance Bonus</h3>
-          <p class="title_exp">Docusign (Dec 2025)</p>
-          <p>For the development of the internal RAG framework and Snowflake Agents.</p>
-        </article>
-        <!-- end of single award -->
-        <!-- single award -->
-        <article class="experience">
-          <h3 class="title_exp">Pint Award</h3>
-          <p class="title_exp">Anheuser-Busch InBev (Dec 2023)</p>
-          <p>Led Smart Brewing Platform, Spearheading Value Generation Exceeding $2 Million</p>
-        </article>
-        <!-- end of single award -->
-        <!-- single award -->
-        <article class="experience">
-          <h3 class="title_exp">Pint Award</h3>
-          <p class="title_exp">Anheuser-Busch InBev (Sep 2022)</p>
-          <p>For work on core engine of Vat Anomaly Detection</p>
-        </article>
-        <!-- end of single award -->
-        <!-- single award -->
-        <article class="experience">
-          <h3 class="title_exp">Rockstar Rookie</h3>
-          <p class="title_exp">Anheuser-Busch InBev (Jul 2022)</p>
-          <p>Contributing and delivering above expectations with less than 6 months in the organization.</p>
-        </article>
-        <!-- end of single award -->
-      </div>
-    </section>
-    <!-- end of awards -->
-
-    <!-- projects -->
-    <section id="projects" class="section blog">
-      <!-- section title -->
-      <div class="section-title">
-        <h2>Projects   <i class="fab fa-dev"></i></h2>
-        <div class="underline"></div>
-      </div>
-      <!--end of section title -->
-      <div class="section-center blog-center">
-        <!-- single article -->
-        <div class="card">
-          <!-- front of the card -->
-          <div class="card-side card-front">
-            <img src="./images/chat.svg" alt="" />
-            <div class="card-info">
-              <h4>Enterprise LLM Chat Platform</h4>
-              <h5>Made using</h5>
-              <p style="margin: 0;"><i title="Python and LiteLLM" class="fab fa-python"></i></p>
-              <p>
-                Multi-model chat with shareable custom GPTs and an LLM marketplace, serving 7,000+ Docusign employees.
-              </p>
-
-              <div class="card-footer">
-                <img src="./images/lokin_cr.jpg" alt="author image" />
-                <a href="#projects" style="text-align: center;"><button class="btn">Enterprise Project</button></a>
-              </div>
-
+            <div class="ask" id="ask">
+              <form id="ask-form">
+                <div>
+                  <label for="question">Ask my resume something</label>
+                  <input id="question" name="question" type="search" autocomplete="off" maxlength="120" />
+                </div>
+                <button class="go">Search</button>
+              </form>
+              <ul class="chips" aria-label="Example questions">
+                <li><button type="button" data-ask>Have you built voice agents?</button></li>
+                <li><button type="button" data-ask>What do you know about GPUs?</button></li>
+                <li><button type="button" data-ask>What do you do for fun?</button></li>
+              </ul>
+              <div class="cells" id="cells" aria-hidden="true"></div>
+              <p class="stat" id="stat" aria-live="polite"></p>
+              <ol class="hits" id="hits"></ol>
+              <p class="stat">Each square is a passage from my resume. The search runs in your browser and only shows what I wrote, so it can't make things up.</p>
             </div>
           </div>
-          <!-- card back  -->
-          <div class="card-side card-back">
+          <figure class="photo" style="margin: 0">
+            <img src="./images/boat.webp" width="960" height="1200" alt="Lokin sitting cross-legged on a wooden boat under a bright pink floral canopy, looking at a phone while a boatman steers" fetchpriority="high" />
+            <figcaption>On a river, probably debugging something.</figcaption>
+          </figure>
+        </div>
+      </section>
 
-          </div>
-        </div>
-        <!-- end of single article -->
-        <!-- single article -->
-        <div class="card">
-          <!-- front of the card -->
-          <div class="card-side card-front">
-            <img src="./images/about.svg" alt="" />
-            <div class="card-info">
-              <h4>RAG-as-a-Service</h4>
-              <h5>Made using</h5>
-              <p style="margin: 0;"><i title="Python, Docling and Qdrant" class="fab fa-python"></i></p>
-              <p>
-                Multi-tenant RAG with semantic chunking, query expansion, re-ranking and hybrid search.
-              </p>
+      <section class="band numbers" aria-label="Career in numbers">
+        <dl class="inner">
+          <div><dt>user scale of the AI application I'm helping build</dt><dd>500M+</dd></div>
+          <div><dt>in measurable business value delivered</dt><dd>$4M+</dd></div>
+          <div><dt>Docusign employees served by a chat platform I built</dt><dd>7,000+</dd></div>
+          <div><dt>years taking ML systems to production</dt><dd>7+</dd></div>
+        </dl>
+      </section>
 
-              <div class="card-footer">
-                <img src="./images/lokin_cr.jpg" alt="author image" />
-                <a href="#projects" style="text-align: center;"><button class="btn">Enterprise Project</button></a>
-              </div>
+      <section class="band" id="work">
+        <div class="inner">
+          <h2>Where I've worked</h2>
+          <div class="jobs">
+            <details open>
+              <summary><span class="when">Jul 2026 to now</span><div><h3>Reliance Intelligence</h3><p>AI Engineer</p></div></summary>
+              <ul>
+                <li>Building an AI application at 500M+ user scale, across the AI and platform stack.</li>
+                <li>Voice conversation flows with LiveKit, SIP trunking and speech-to-speech models.</li>
+                <li>Hierarchical RAG that selects from 120+ skills and MCPs.</li>
+                <li>A publishing pipeline for skills, with regression testing and blast-radius analysis.</li>
+                <li>Guardrails, jailbreak detection and prompt-injection testing, with MLflow tracing and Langfuse evaluations.</li>
+              </ul>
+            </details>
+            <details>
+              <summary><span class="when">Mar 2025 to Jul 2026</span><div><h3>Docusign</h3><p>GenAI Engineer</p></div></summary>
+              <ul>
+                <li>Enterprise LLM chat platform for 7,000+ employees, with 500+ daily active users. I was the sole engineer.</li>
+                <li>Production RAG-as-a-Service with Docling, re-ranking and hybrid search.</li>
+                <li>Vector database benchmarking that led to org-wide adoption of Qdrant.</li>
+                <li>Web search costs down 40%, using Exa and a custom LiteLLM interceptor.</li>
+                <li>Agentic workflows on Snowflake, CrewAI and Glean.</li>
+              </ul>
+            </details>
+            <details>
+              <summary><span class="when">Feb 2022 to Mar 2025</span><div><h3>Anheuser-Busch InBev</h3><p>Senior Machine Learning Engineer</p></div></summary>
+              <h4>GenAI</h4>
+              <ul>
+                <li>LLM services on Kubernetes with MIG GPU partitioning, saving about $200k in infrastructure costs.</li>
+                <li>A RAG Fusion engine for SQL and unstructured data, and vLLM serving of quantised models.</li>
+              </ul>
+              <h4>Brewing</h4>
+              <ul>
+                <li>500+ LightGBM models for process optimisation, with a Dash interface adding about $300k in value.</li>
+                <li>Technical lead for a team of 4 data scientists.</li>
+              </ul>
+              <h4>Finance products</h4>
+              <ul>
+                <li>Duplicate invoice detection, with $2M in verified savings.</li>
+                <li>An AutoML forecasting package that reached 95% accuracy on cash flow, against a 92% standard.</li>
+              </ul>
+            </details>
+            <details>
+              <summary><span class="when">Jan 2019 to Jan 2022</span><div><h3>Sopra Steria</h3><p>Software Engineer, after starting as a trainee</p></div></summary>
+              <ul>
+                <li>REST API microservices with Flask on OpenShift, deployed through Jenkins.</li>
+                <li>Faster Elasticsearch queries for production workloads.</li>
+                <li>Benchmarks of question-answering models from HuggingFace and DeepPavlov.</li>
+                <li>Mentored 3 interns, all of whom converted to full-time roles.</li>
+              </ul>
+            </details>
+            <details>
+              <summary><span class="when">Jun to Aug 2018</span><div><h3>WNM Clothing</h3><p>Web Developer</p></div></summary>
+              <ul><li>Sole developer of the company's online shop, from hosting and email to payments.</li></ul>
+            </details>
+          </div>
+        </div>
+      </section>
 
-            </div>
-          </div>
-          <!-- card back  -->
-          <div class="card-side card-back">
+      <section class="band projects" id="projects">
+        <div class="inner">
+          <h2>How a few of them work</h2>
+          <p class="lede">The key step in each one is highlighted.</p>
+          <article class="case">
+            <div><h3>RAG as a service</h3><p class="where">Docusign</p><p>One shared retrieval system, so internal teams don't each have to build their own.</p></div>
+            <ol class="flow"><li>Parse with Docling</li><li>Split by meaning</li><li>Store in Qdrant</li><li class="key">Hybrid search and re-rank</li></ol>
+          </article>
+          <article class="case">
+            <div><h3>Company-wide LLM chat</h3><p class="where">Docusign</p><p>A single place for 7,000+ employees to use many models and share custom GPTs.</p></div>
+            <ol class="flow"><li>Employee asks</li><li class="key">Route to the right model</li><li>Answer, or a shared GPT</li></ol>
+          </article>
+          <article class="case">
+            <div><h3>Duplicate invoice detection</h3><p class="where">Anheuser-Busch InBev</p><p>Finds invoices that say the same thing in different words. Verified savings: $2M.</p></div>
+            <ol class="flow"><li>Invoices come in</li><li class="key">Match by meaning</li><li>Apply business rules</li><li>Flag duplicates</li></ol>
+          </article>
+          <article class="case">
+            <div><h3>500+ brewing models</h3><p class="where">Anheuser-Busch InBev</p><p>Learns what drives brewing results, and shows brewers why. Used across 3 zones.</p></div>
+            <ol class="flow"><li>Process data</li><li>Tune LightGBM with Optuna</li><li class="key">Explain with SHAP</li><li>Decide in Dash</li></ol>
+          </article>
 
-          </div>
+          <h3 style="margin-top: 40px">Open source and side projects</h3>
+          <ul class="repos">
+            <li><a href="https://github.com/alphabetagamer/document-extractor"><b>Document extractor</b><span>Pull structured data out of documents with Pydantic and prompts.</span></a></li>
+            <li><a href="https://github.com/alphabetagamer/google_photos_dedup"><b>Google Photos dedup</b><span>Find and remove duplicate photos and videos.</span></a></li>
+            <li><a href="https://github.com/alphabetagamer/whatsapp_analysis_server"><b>WhatsApp chat analysis</b><span>Turn an exported chat into stats about who says what.</span></a></li>
+            <li><a href="https://github.com/alphabetagamer/InstaNonfollowers"><b>Instagram non-followers</b><span>See who doesn't follow you back. Use responsibly.</span></a></li>
+          </ul>
         </div>
-        <!-- end of single article -->
-        <!-- single article -->
-        <div class="card">
-          <!-- front of the card -->
-          <div class="card-side card-front">
-            <img src="./images/health.svg" alt="" />
-            <div class="card-info">
-              <h4>Duplicate Invoice Detection</h4>
-              <h5>Made using</h5>
-              <p style="margin: 0;"><i title="Python and NLP" class="fab fa-python"></i></p>
-              <p>
-                Semantic matching combined with business logic, delivering $2M in verified cost savings.
-              </p>
+      </section>
 
-              <div class="card-footer">
-                <img src="./images/lokin_cr.jpg" alt="author image" />
-                <a href="#projects" style="text-align: center;"><button class="btn">Enterprise Project</button></a>
-              </div>
+      <section class="band" id="skills">
+        <div class="inner">
+          <h2>What I work with</h2>
+          <p class="lede">Pick one to see where I've used it.</p>
+          <dl class="skills">
+            <div><dt>GenAI</dt><dd><ul class="chips"><li><button type="button" data-ask>RAG</button></li><li><button type="button" data-ask>Agents</button></li><li><button type="button" data-ask>MCP</button></li><li><button type="button" data-ask>LiveKit</button></li><li><button type="button" data-ask>LiteLLM</button></li><li><button type="button" data-ask>CrewAI</button></li><li><button type="button" data-ask>Evaluation</button></li></ul></dd></div>
+            <div><dt>Infrastructure</dt><dd><ul class="chips"><li><button type="button" data-ask>vLLM</button></li><li><button type="button" data-ask>Kubernetes</button></li><li><button type="button" data-ask>Quantisation</button></li><li><button type="button" data-ask>Observability</button></li></ul></dd></div>
+            <div><dt>Data</dt><dd><ul class="chips"><li><button type="button" data-ask>Qdrant</button></li><li><button type="button" data-ask>Redis</button></li><li><button type="button" data-ask>Elasticsearch</button></li><li><button type="button" data-ask>PySpark</button></li><li><button type="button" data-ask>SQL</button></li></ul></dd></div>
+            <div><dt>Machine learning</dt><dd><ul class="chips"><li><button type="button" data-ask>Forecasting</button></li><li><button type="button" data-ask>LightGBM</button></li><li><button type="button" data-ask>XGBoost</button></li><li><button type="button" data-ask>NLP</button></li></ul></dd></div>
+          </dl>
 
-            </div>
+          <div class="about">
+            <div><h3>Awards</h3><ul><li>Performance Bonus<span>Docusign, Dec 2025</span></li><li>Pint Award, Smart Brewing Platform<span>AB InBev, Dec 2023</span></li><li>Pint Award, Vat Anomaly Detection<span>AB InBev, Sep 2022</span></li><li>Rockstar Rookie<span>AB InBev, Jul 2022</span></li></ul></div>
+            <div><h3>Education</h3><ul><li>B.Tech, Computer Science Engineering<span>Amity University Kolkata, 2015 to 2019</span></li><li>ISC and ICSE<span>MP Birla Foundation school, Kolkata</span></li></ul></div>
+            <div><h3>Away from the keyboard</h3><ul><li lang="hi">मुझे शतरंज खेलना बहुत पसंद है।<span lang="en">I love playing chess.</span></li><li lang="bn">আমার জন্ম কলকাতায়।<span lang="en">I was born in Kolkata.</span></li><li lang="de">Ich lerne gerade Deutsch.<span lang="en">I'm learning German.</span></li></ul></div>
           </div>
-          <!-- card back  -->
-          <div class="card-side card-back">
+        </div>
+      </section>
 
+      <section class="band contact" id="contact">
+        <div class="inner">
+          <div>
+            <h2>Say hello</h2>
+            <p class="lede">Got a hard LLM problem, a role, or a good chess opening? I'd like to hear about it.</p>
+            <ul class="social">
+              <li><a href="https://github.com/alphabetagamer"><svg aria-hidden="true"><use href="#i-github" /></svg>GitHub</a></li>
+              <li><a href="https://www.linkedin.com/in/lokin-sethia-456626154/"><svg aria-hidden="true"><use href="#i-linkedin" /></svg>LinkedIn</a></li>
+              <li><a href="mailto:hello@lokin.dev"><svg aria-hidden="true"><use href="#i-mail" /></svg>Email</a></li>
+              <li><a href="https://steamcommunity.com/id/alphabeta_g/"><svg aria-hidden="true"><use href="#i-steam" /></svg>Steam</a></li>
+              <li><a href="https://www.facebook.com/lokin2906/"><svg aria-hidden="true"><use href="#i-facebook" /></svg>Facebook</a></li>
+            </ul>
           </div>
+          <form id="contact-form">
+            <label>Your name<input id="cf-name" name="name" autocomplete="name" maxlength="100" required /></label>
+            <label>Your email<input id="cf-email" name="email" type="email" autocomplete="email" maxlength="200" required /></label>
+            <label class="wide">Message<textarea id="cf-message" name="message" maxlength="4000" required></textarea></label>
+            <div class="trap" aria-hidden="true"><label>Leave this empty<input name="_gotcha" tabindex="-1" autocomplete="off" /></label></div>
+            <div class="wide"><button class="go">Send message</button></div>
+            <p class="wide" id="form-status" role="status"></p>
+          </form>
         </div>
-        <!-- end of single article -->
-        <!-- single article -->
-        <div class="card">
-          <!-- front of the card -->
-          <div class="card-side card-front">
-            <img src="./images/chat.svg" alt="" />
-            <div class="card-info">
-              <h4>RAG Fusion Engine</h4>
-              <h5>Made using</h5>
-              <p style="margin: 0;"><i title="Python and LangChain" class="fab fa-python"></i> <i title="Azure OpenAI" class="fab fa-microsoft"></i></p>
-              <p>
-                Domain-agnostic RAG system with SQL and unstructured data retrieval capabilities.
-              </p>
-              
-              <div class="card-footer">
-                <img src="./images/lokin_cr.jpg" alt="author image" />
-                <a href="#projects" style="text-align: center;"><button class="btn">Enterprise Project</button></a>
-              </div>
-              
-            </div>
-          </div>
-          <!-- card back  -->
-          <div class="card-side card-back">
-           
-          </div>
-        </div>
-        <!-- end of single article -->
-        <!-- single article -->
-        <div class="card">
-          <!-- front of the card -->
-          <div class="card-side card-front">
-            <img src="./images/site.svg" alt="" />
-            <div class="card-info">
-              <h4>Hackathon Platform</h4>
-              <h5>Made using</h5>
-              <p style="margin: 0;"><i title="Python and Flask" class="fab fa-python"></i> <i title="Azure" class="fab fa-microsoft"></i></p>
-              <p>
-                Hackathon Platform for organization use, hosting multiple hackathons with 200+ users.
-              </p>
-              
-              <div class="card-footer">
-                <img src="./images/lokin_cr.jpg" alt="author image" />
-                <a href="#projects" style="text-align: center;"><button class="btn">Internal Project</button></a>
-              </div>
-              
-            </div>
-          </div>
-          <!-- card back  -->
-          <div class="card-side card-back">
-           
-          </div>
-        </div>
-        <!-- end of single article -->
-        <!-- single article -->
-        <div class="card">
-          <!-- front of the card -->
-          <div class="card-side card-front">
-            <img src="./images/insta.svg" alt="" />
-            <div class="card-info">
-              <h4>Instagram Non Followers</h4>
-              <h5>Made using</h5>
-              <p style="margin: 0;"><i title="JavaScript" class="fab fa-js-square"></i></p>
-              <p>
-                A JavaScript project to get a list of people who are not following you back on Instagram.
-              </p>
-              
-              <div class="card-footer">
-                <img src="./images/lokin_cr.jpg" alt="author image" />
-                <a href="https://github.com/alphabetagamer/InstaNonfollowers" style="text-align: center;"><button class="btn">visit project</button></a>
-              </div>
-              
-            </div>
-          </div>
-          <!-- card back  -->
-          <div class="card-side card-back">
-           
-          </div>
-        </div>
-        <!-- end of single article -->
-        <!-- single article -->
-        <div class="card">
-          <!-- front of the card -->
-          <div class="card-side card-front">
-            <img src="./images/chat.svg" alt="" />
-            <div class="card-info">
-              <h4>WhatsApp Chat Analysis</h4>
-              <h5>Made using</h5>
-              <p style="margin: 0;"><i title="Python and Flask" class="fab fa-python"></i></p>
-              <p>
-                Get Interesting user based data from Personal and Group chats 
-                <br>
-                Currently deployed on Heroku
-              </p>
-              
-              <div class="card-footer">
-                <img src="./images/lokin_cr.jpg" alt="author image" />
-                <a href="https://github.com/alphabetagamer/whatsapp_analysis_server" style="text-align: center;"><button class="btn">visit project</button></a>
-              </div>
-              
-            </div>
-          </div>
-          <!-- card back  -->
-          <div class="card-side card-back">
-           
-          </div>
-        </div>
-        <!-- end of single article -->
-        <!-- single article -->
-        <div class="card">
-          <!-- front of the card -->
-          <div class="card-side card-front">
-            <img src="./images/health.svg" alt="" />
-            <div class="card-info">
-              <h4>AutoML Forecasting</h4>
-              <h5>Made using</h5>
-              <p style="margin: 0;"><i title="Python and Darts" class="fab fa-python"></i> <i title="Azure ML" class="fab fa-microsoft"></i></p>
-              <p>
-                AutoML forecasting package using Darts for feature generation, selection, and pruning. 95% accuracy in cash flow forecasting.
-              </p>
-              
-              <div class="card-footer">
-                <img src="./images/lokin_cr.jpg" alt="author image" />
-                <a href="#projects" style="text-align: center;"><button class="btn">Enterprise Project</button></a>
-              </div>
-              
-            </div>
-          </div>
-          <!-- card back  -->
-          <div class="card-side card-back">
-           
-          </div>
-        </div>
-        <!-- end of single article -->
+      </section>
+    </main>
+
+    <footer>
+      <div class="inner">
+        <span id="visitor-line" hidden>You're visitor <strong>#<span id="visits"></span></strong></span>
+        <span>Press ~ or tap &gt;_ for a surprise.</span>
+        <span>&copy; <span id="year">2026</span> Lokin Sethia</span>
       </div>
-    </section>
-    <!--end of projects -->
-
-
-
-    <!-- footer -->
-    <footer class="footer">
-      <p>&copy; <span id="date"></span> Lokin Sethia. all rights reserved</p>
     </footer>
 
-    <!--script tags-->
-    <script src="https://cdn.jsdelivr.net/npm/typeit@7.0.4/dist/typeit.min.js"></script>
-    <script src="./js/app.js"></script>
-    <script src="https://code.iconify.design/1/1.0.7/iconify.min.js"></script>
+    <dialog id="term" aria-label="Terminal">
+      <header><span>lokin.dev</span><button id="close-term" type="button" aria-label="Close the terminal">&times;</button></header>
+      <div id="log" role="log"></div>
+      <form id="term-form"><label for="term-input">&gt;</label><input id="term-input" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="type a command" /></form>
+    </dialog>
+
+    <script src="./js/site.js"></script>
   </body>
 </html>
