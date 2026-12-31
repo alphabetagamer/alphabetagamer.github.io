@@ -1,14 +1,14 @@
-/* Colours come from the boat photo: canopy pink, marigold, wet wood */
+/* Colours come from the boat photo: canopy amber on charcoal */
 :root {
   color-scheme: light dark;
-  --bg: light-dark(#fffaf7, #1a1110);
-  --raised: light-dark(#ffffff, #261a18);
-  --ink: light-dark(#26140f, #fbeee8);
-  --soft: light-dark(#6d544c, #c9b1a8);
-  --line: light-dark(#ecd9d0, #43302b);
-  --accent: light-dark(#c4174f, #ff6f95);
-  --canopy: #ff5f88;
-  --canopy-ink: #2a0a14;
+  --bg: light-dark(#fafafa, #131416);
+  --raised: light-dark(#ffffff, #1e2023);
+  --ink: light-dark(#1b1c1f, #f1f1ef);
+  --soft: light-dark(#5c5f66, #b3b6bc);
+  --line: light-dark(#dfe0e3, #35383e);
+  --accent: light-dark(#8a5300, #ffbe45);
+  --brand: #ffb224;
+  --brand-ink: #1b1c1f;
   --marigold: #ffc931;
   --display: "Gabarito", "Trebuchet MS", system-ui, sans-serif;
   --body: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -49,22 +49,21 @@ button { cursor: pointer; }
   position: sticky;
   top: 0;
   z-index: 10;
-  background: var(--canopy);
-  color: var(--canopy-ink);
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
   padding: 6px max(5vw, 18px);
 }
 .canopy .inner { display: flex; align-items: center; gap: 4px 20px; }
 .canopy a { color: inherit; text-decoration: none; font-weight: 600; padding: 10px 4px; }
-.canopy a:hover { text-decoration: underline; }
+.canopy a:hover { color: var(--accent); }
 .canopy .name { font: 800 1.3rem var(--display); margin-right: auto; white-space: nowrap; }
-.canopy :focus-visible { outline-color: var(--canopy-ink); }
 .canopy button {
   min-width: 44px;
   height: 44px;
   border: 0;
   border-radius: 10px;
-  background: var(--canopy-ink);
-  color: #fff;
+  background: var(--brand);
+  color: var(--brand-ink);
   font: 700 15px var(--mono);
 }
 .canopy #theme { background: transparent; color: inherit; display: grid; place-items: center; }
@@ -104,9 +103,9 @@ button { cursor: pointer; }
   text-decoration: none;
   transition: background 0.18s, color 0.18s, border-color 0.18s, transform 0.18s;
 }
-.social svg { width: 19px; height: 19px; fill: var(--accent); transition: fill 0.18s; }
-.social a:hover { background: var(--canopy); border-color: var(--canopy); color: var(--canopy-ink); transform: translateY(-2px); }
-.social a:hover svg { fill: var(--canopy-ink); }
+.social svg { width: 19px; height: 19px; fill: light-dark(var(--ink), var(--accent)); transition: fill 0.18s; }
+.social a:hover { background: var(--brand); border-color: var(--brand); color: var(--brand-ink); transform: translateY(-2px); }
+.social a:hover svg { fill: var(--brand-ink); }
 
 /* Ask my resume */
 .ask { margin-top: 30px; }
@@ -126,11 +125,11 @@ button { cursor: pointer; }
   padding: 0 24px;
   border: 0;
   border-radius: 12px;
-  background: var(--canopy);
-  color: var(--canopy-ink);
+  background: var(--brand);
+  color: var(--brand-ink);
   font-weight: 700;
 }
-.go:hover { background: var(--marigold); }
+.go:hover { filter: brightness(1.1); }
 .go:disabled { opacity: 0.6; cursor: default; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 0; padding: 0; list-style: none; }
 .chips button {
@@ -152,22 +151,22 @@ button { cursor: pointer; }
   background: var(--line);
   transition: background 0.25s, transform 0.25s;
 }
-.cells i.scan { background: var(--marigold); }
-.cells i.hit { background: var(--canopy); transform: translateY(-5px); }
+.cells i.scan { background: var(--soft); }
+.cells i.hit { background: var(--brand); transform: translateY(-5px); }
 .stat { color: var(--soft); font-size: 15px; min-height: 1.6em; }
 .hits { list-style: none; margin: 10px 0 0; padding: 0; min-height: 250px; }
 .hits li { padding: 14px 0; border-top: 1px solid var(--line); }
 .hits b { font-family: var(--display); font-size: 1.08rem; }
 .hits small { color: var(--soft); font-size: 14px; margin-left: 8px; }
 .hits p { margin-top: 2px; }
-mark { background: var(--marigold); color: #26140f; border-radius: 4px; padding: 0 3px; }
+mark { background: var(--marigold); color: #1b1c1f; border-radius: 4px; padding: 0 3px; }
 
 /* Numbers */
-.numbers { background: var(--canopy); color: var(--canopy-ink); padding-block: clamp(32px, 4vw, 52px); }
-.numbers dl { margin: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
+.numbers { padding-block: 0; }
+.numbers dl { margin-block: 0; padding: clamp(28px, 4vw, 48px) clamp(18px, 3vw, 40px); border-radius: 20px; background: var(--brand); color: var(--brand-ink); text-align: center; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
 .numbers div { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
 .numbers dd { margin: 0; font: 800 clamp(2.2rem, 5vw, 3.6rem)/1 var(--display); font-variant-numeric: tabular-nums; }
-.numbers dt { margin-top: 8px; font-weight: 500; line-height: 1.35; }
+.numbers dt { margin-top: 10px; font-weight: 500; line-height: 1.35; text-wrap: balance; }
 
 /* Experience */
 .jobs { margin-top: 34px; border-bottom: 1px solid var(--line); }
@@ -200,7 +199,7 @@ mark { background: var(--marigold); color: #26140f; border-radius: 4px; padding:
 .jobs h4 { margin: 0 48px 8px 210px; font: 700 1.05rem var(--display); }
 
 /* Projects */
-.projects { background: light-dark(#ffeef0, #221512); }
+.projects { background: light-dark(#f0f0f1, #191b1e); }
 .case {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
@@ -235,7 +234,7 @@ mark { background: var(--marigold); color: #26140f; border-radius: 4px; padding:
   color: var(--accent);
   font-size: 18px;
 }
-.flow li.key { background: var(--canopy); border-color: var(--canopy); color: var(--canopy-ink); font-weight: 700; }
+.flow li.key { background: var(--brand); border-color: var(--brand); color: var(--brand-ink); font-weight: 700; }
 .repos { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 clamp(24px, 5vw, 64px); }
 .repos a { display: block; padding: 16px 0; border-top: 1px solid var(--line); color: inherit; text-decoration: none; }
 .repos b { font: 700 1.15rem var(--display); }
@@ -254,7 +253,7 @@ mark { background: var(--marigold); color: #26140f; border-radius: 4px; padding:
 .about li span { display: block; color: var(--soft); font-size: 15px; }
 
 /* Contact */
-.contact { background: #26140f; color: #fbeee8; color-scheme: dark; --ink: #fbeee8; --soft: #d3bcb3; --line: #57403a; --accent: #ff86a5; --raised: #351f19; }
+.contact { background: #1b1c1f; color: #f1f1ef; color-scheme: dark; --ink: #f1f1ef; --soft: #b3b6bc; --line: #3d4047; --accent: #ffbe45; --raised: #2a2c31; }
 .contact .inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: clamp(28px, 6vw, 80px); }
 .contact form { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .contact label { font-weight: 600; display: block; }
@@ -264,14 +263,14 @@ mark { background: var(--marigold); color: #26140f; border-radius: 4px; padding:
   width: 100%;
   margin-top: 6px;
   padding: 12px 14px;
-  border: 1px solid #8f746b;
+  border: 1px solid #7d828b;
   border-radius: 10px;
   background: var(--raised);
 }
 .contact textarea { min-height: 140px; resize: vertical; }
 .trap { position: absolute; left: -9999px; }
-footer { background: #26140f; color: #d3bcb3; padding: 22px max(5vw, 18px) 30px; font-size: 15px; }
-footer .inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; border-top: 1px solid #57403a; padding-top: 22px; }
+footer { background: #1b1c1f; color: #b3b6bc; padding: 22px max(5vw, 18px) 30px; font-size: 15px; }
+footer .inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; border-top: 1px solid #3d4047; padding-top: 22px; }
 footer strong { color: var(--marigold); font: 800 1.25rem var(--display); }
 
 /* Terminal */
@@ -280,31 +279,31 @@ footer strong { color: var(--marigold); font: 800 1.25rem var(--display); }
   height: min(560px, calc(100dvh - 40px));
   max-width: none;
   padding: 0;
-  border: 2px solid var(--canopy);
+  border: 2px solid var(--brand);
   border-radius: 14px;
-  background: #150c0b;
-  color: #fbeee8;
+  background: #0e0f11;
+  color: #f1f1ef;
   color-scheme: dark;
   font: 15px/1.55 var(--mono);
   overflow: hidden;
 }
 #term[open] { display: flex; flex-direction: column; }
-#term::backdrop { background: rgb(20 8 6 / 0.65); }
-#term header { display: flex; align-items: center; justify-content: space-between; background: var(--canopy); color: var(--canopy-ink); padding-left: 16px; font-weight: 700; }
+#term::backdrop { background: rgb(10 10 12 / 0.7); }
+#term header { display: flex; align-items: center; justify-content: space-between; background: var(--brand); color: var(--brand-ink); padding-left: 16px; font-weight: 700; }
 #term header button { width: 44px; height: 44px; border: 0; background: none; font-size: 22px; }
 #log { flex: 1; overflow-y: auto; padding: 14px 16px; overflow-wrap: anywhere; }
 #log p { white-space: pre-wrap; margin-bottom: 6px; }
 #log .in { color: var(--marigold); }
-#log button.cmd { border: 0; background: none; color: #ff86a5; padding: 4px 0; text-decoration: underline; font: inherit; }
-#term form { display: flex; align-items: center; gap: 10px; border-top: 1px solid #43302b; padding: 0 16px; }
+#log button.cmd { border: 0; background: none; color: #ffbe45; padding: 4px 0; text-decoration: underline; font: inherit; }
+#term form { display: flex; align-items: center; gap: 10px; border-top: 1px solid #35383e; padding: 0 16px; }
 #term form label { color: var(--marigold); }
 #term input { flex: 1; height: 50px; border: 0; background: none; font-size: 16px; outline: none; }
-.board { display: grid; grid-template-columns: repeat(8, 1fr); width: min(320px, 100%); aspect-ratio: 1; margin: 6px 0 10px; border: 2px solid #8a5a48; }
-.board button { border: 0; padding: 0; background: #e9c9ae; font: clamp(20px, 6vw, 30px)/1 "Segoe UI Symbol", "Apple Symbols", "Noto Sans Symbols 2", sans-serif; color: #26140f; aspect-ratio: 1; }
-.board button.dark { background: #a8674f; }
-.board button.white { color: #fff; text-shadow: 0 0 2px #26140f, 0 0 2px #26140f, 0 1px 2px #26140f; }
+.board { display: grid; grid-template-columns: repeat(8, 1fr); width: min(320px, 100%); aspect-ratio: 1; margin: 6px 0 10px; border: 2px solid #6b6f78; }
+.board button { border: 0; padding: 0; background: #e2e3e6; font: clamp(20px, 6vw, 30px)/1 "Segoe UI Symbol", "Apple Symbols", "Noto Sans Symbols 2", sans-serif; color: #1b1c1f; aspect-ratio: 1; }
+.board button.dark { background: #8f949e; }
+.board button.white { color: #fff; text-shadow: 0 0 2px #1b1c1f, 0 0 2px #1b1c1f, 0 1px 2px #1b1c1f; }
 .board button.sel { background: var(--marigold); }
-.board button.won { background: var(--canopy); }
+.board button.won { background: #6fbf73; }
 .board button:focus-visible { outline-offset: -3px; }
 
 @media (max-width: 860px) {
